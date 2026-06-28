@@ -1,12 +1,8 @@
-import './App.css'
+import Body from './components/Body'
 
 function App() {
   return (
-      <section id="center">
-        <div>
-          <h1 className='text-3xl text-green-600'>Get started</h1>
-        </div>
-      </section>
+    <Body/>
   )
 }
 
